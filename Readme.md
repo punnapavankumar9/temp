@@ -1,417 +1,294 @@
-Recreate an Abstract Blue 3D Wireframe Fabric Sculpture as a Pure SVG
+Visual Correction Task: Make the Existing SVG Match the Original Blue Wireframe Fabric Sculpture
 
-Act as an expert in computational geometry, parametric 3D modelling, generative art, mathematical surface construction, and advanced SVG engineering.
+You have already generated an SVG representing an abstract blue wireframe sculpture.
 
-Create a highly detailed, standalone SVG artwork depicting an intricate, vertically flowing, three-dimensional blue wireframe sculpture.
+The current result captures the broad concept, but it is visually different from the intended artwork.
 
-The artwork should look like an extremely fine, translucent, woven fabric that has been twisted, stretched, folded, and suspended in the air.
+Your task is to FIX THE EXISTING SVG implementation.
 
-The entire sculpture must be made from thousands of thin, interconnected, curved blue filaments.
+Do not simply adjust colours or add more glow. The fundamental problem is the geometry, surface construction, mesh density, and rendering style.
 
-The goal is to create a sophisticated 3D mathematical wireframe artwork, not a conventional illustration.
+Preserve the existing output dimensions and technical requirements. Do not change the established canvas configuration.
 
-1. Overall appearance
+1. Main problem: The sculpture looks too solid
 
-The sculpture is an elongated, asymmetrical, organic structure.
+The current implementation looks like a glossy, metallic, three-dimensional object with some wireframe lines drawn across its surface.
 
-It consists of several interconnected fabric-like surfaces that expand horizontally, fold over one another, twist through narrow connecting sections, and eventually taper into a small curved extension.
+That is incorrect.
 
-Imagine translucent silk fabric made entirely of thousands of fine blue threads.
+The intended artwork must look like a translucent fabric sculpture constructed entirely from thousands of fine, interconnected blue filaments.
 
-The threads create a delicate, tightly woven mesh.
+The mesh should define the surface itself.
 
-The surface appears three-dimensional because the mesh follows complex folds, bends, twists, and changes in depth.
+There must not be large smooth, solid-looking regions.
 
-The artwork should have:
+Required correction
 
-- A narrow, folded upper structure.
-- A broad, illuminated, horizontally expanding upper formation.
-- A complex central crossing of overlapping mesh surfaces.
-- A second broad, darker horizontal formation underneath.
-- A narrow, twisting descending connection.
-- A small, curved, leaf-like mesh extension at the bottom.
+- Remove or substantially reduce solid surface fills.
+- Remove glossy metallic appearance.
+- Remove plastic-like material characteristics.
+- Reduce specular highlights.
+- Increase the visibility of individual mesh filaments.
+- Make the entire surface appear woven and translucent.
+- Preserve dark gaps between individual filaments.
+- Ensure that mesh lines follow the actual three-dimensional curvature.
 
-The overall sculpture must look like one continuous flowing structure.
+The sculpture should look like illuminated, extremely fine woven silk suspended in darkness.
 
-It should not look like several disconnected objects.
+2. Correct the overall silhouette
 
-2. Background
+The current sculpture looks too narrow, too vertically stacked, and too much like a collection of pointed metallic shapes.
 
-Use absolute black: #000000.
+The intended sculpture has a much broader, flowing silhouette.
 
-The black background must remain completely clean and uninterrupted.
+Its horizontal formations should spread organically on both sides of the central axis.
 
-No stars, particles, noise, smoke, typography, logos, borders, or decorative elements.
+The main upper formation should expand prominently towards the left.
 
-The sculpture should float in the center of the black environment with generous empty space surrounding it.
+The lower broad formation should expand prominently towards the right.
 
-3. Detailed geometry and silhouette
+These two formations should overlap and connect through a complex central twisting structure.
 
-Follow this description carefully, from top to bottom.
+Do not create two independent objects.
 
-A. Upper folded structure
+They must appear to be different folds of one continuous piece of flowing mesh fabric.
 
-At the top, create a narrow, vertically oriented, folded mesh surface.
+3. Correct the upper structure
 
-It begins as a relatively thin, elongated structure with a rounded, curved upper end.
+The current version has a sharp, almost leaf-shaped vertical spike with a bright white tip.
 
-The structure has a slight diagonal inclination and appears to twist around itself.
+This looks too rigid and pointed.
 
-Its silhouette resembles a narrow piece of translucent fabric that has been folded and pulled upwards.
+Replace this appearance with a narrow, delicate, folded mesh structure.
 
-The surface is not cylindrical.
+It should:
 
-It is flattened and irregular, with visible curvature across its width.
+- Have a curved, slightly twisting silhouette.
+- Look like a piece of thin fabric folded upwards.
+- Have a visible woven texture throughout.
+- Transition naturally into the upper central structure.
+- Avoid sharp metallic-looking edges.
+- Avoid pure white tips.
 
-The upper portion should have dark blue mesh lines with selected brighter blue filaments.
+Use restrained blue illumination.
 
-As it descends, it gradually expands and becomes part of a more complex overlapping structure.
+4. Correct the large upper formation
 
-B. Upper diagonal crossing
+The current upper central portion looks like a dark, rounded, glossy ball surrounded by several thin blade-like extensions.
 
-Immediately below the narrow upper structure, introduce a broad diagonal fold.
+This is one of the biggest visual mistakes.
 
-Several parts of the fabric should appear to cross one another.
+The intended appearance is a broad, irregularly shaped fabric surface with a complex flowing contour.
 
-A narrow section of mesh curves diagonally across the center, forming a twisted ridge.
+It should extend considerably towards the left.
 
-The ridge should have a bright blue upper-facing edge and a darker underside.
+The surface must have:
 
-The surface should appear to fold over itself rather than simply intersect another flat surface.
+- A broad, undulating leftward extension.
+- A gently curved upper boundary.
+- A folded, inward-curving lower boundary.
+- A smooth transition towards the central twisting region.
+- Fine, densely packed mesh filaments throughout.
 
-The mesh should follow the fold naturally.
+Do not create a spherical centre.
 
-C. Large upper-middle flowing formation
+Do not create a solid black or glossy bulb surrounded by blue outlines.
 
-This is the most visually prominent part of the sculpture.
+The entire region must read as a translucent woven surface.
 
-Create a large, broad, horizontally expanding fabric surface.
+Its brightness should come from the blue filaments and their intersections, not from white reflective spots.
 
-Its left side extends outward into a wide, rounded, slightly pointed organic edge.
+5. Correct the central intersection
 
-The upper contour is gently curved and rises towards the central region.
+The current output has insufficient mesh detail in the central region.
 
-The lower contour bends inward and forms a large flowing depression.
+It looks like several smooth surfaces overlapping.
 
-The right side curves back towards the central vertical structure.
+Replace this with a complex network of overlapping translucent mesh folds.
 
-The overall shape resembles a large sheet of silk being stretched sideways while simultaneously twisting in three-dimensional space.
+Create:
 
-It should not resemble an oval, circle, or regular wave.
+- Multiple curved mesh surfaces.
+- Diagonal twisting connections.
+- Natural surface deformations.
+- Foreground and background mesh layers.
+- Dense curved intersections.
+- Dark recessed folds.
+- Selective blue highlights.
 
-The left portion should appear broad and relatively soft.
+The mesh should remain visible even where surfaces overlap.
 
-The central portion should contain tightly packed curved mesh lines.
+Avoid creating a thick, opaque central mass.
 
-The right portion should transition into a complex overlapping fold.
+6. Correct the lower broad formation
 
-The upper-middle formation should be the brightest area of the artwork.
+The current lower formation looks like a narrow, sharp-edged metallic blade.
 
-Its illuminated mesh should predominantly use medium ocean blue, electric steel blue, and luminous cyan-blue.
+This needs to become a much broader, irregular, flowing mesh sheet.
 
-The brightest highlights should follow selected curved ridges rather than uniformly illuminating the entire surface.
+The intended lower formation expands predominantly towards the right.
 
-The mesh must remain visible as individual filaments.
+Its silhouette should have:
 
-D. Central folded intersection
+- A broad, flowing upper contour.
+- A rounded but irregular outer-right extension.
+- A deeply curved lower boundary.
+- Multiple subtle fabric folds.
+- A gradual transition towards the narrow descending connection.
 
-Below and around the large upper formation, create a complex crossing of multiple mesh surfaces.
+The entire formation must be made from fine wireframe filaments.
 
-This region is visually intricate.
+Its interior should be dark blue, but not empty or solid black.
 
-One surface should appear to pass over another.
+Use visible dark-blue mesh lines with selected illuminated ridges.
 
-A narrow diagonal fold should travel through the middle.
+Do not create a smooth triangular or blade-shaped surface.
 
-The mesh should compress around the narrow folds and spread out across wider surfaces.
+7. Correct the lower tail
 
-Use depth ordering to make some parts appear in the foreground and others recede into darkness.
+The current output has a relatively straight, narrow connection and a small pointed extension.
 
-The central area should contain dense, closely spaced blue filaments.
+The intended tail has a more organic, twisting movement.
 
-Some regions should be illuminated, while recessed folds should become deep navy blue.
+It descends from the lower broad formation, narrows, curves sideways, and expands into a small delicate folded fabric surface.
 
-Avoid simple X-shaped crossings.
+The final extension should look like a tiny piece of flowing silk.
 
-The structure must look like naturally folded fabric.
+Its mesh must remain visible.
 
-E. Lower broad flowing formation
+Avoid a simple straight ribbon or a geometric leaf.
 
-Underneath the bright upper formation, create a second wide horizontal mesh surface.
+8. Mesh density: The highest technical priority
 
-This surface should extend predominantly towards the right.
+The current mesh is too subtle in some areas and almost absent in others.
 
-Its silhouette should be irregular, wide, and asymmetrical.
+The intended artwork has an extremely fine and dense woven appearance across practically the entire sculpture.
 
-The upper contour begins around the central structure and flows outward towards the right.
+Implement two intersecting families of curved filaments:
 
-The rightmost section forms a broad, rounded, slightly irregular extension.
+A. Longitudinal curves following the direction of the fabric.
 
-The lower contour bends downwards and creates several deeper fabric-like folds.
+B. Transverse curves wrapping across the width of the fabric.
 
-The left portion connects to the narrow central structure.
+Their intersections must form a dense, organic mesh.
 
-The overall surface should look like a large translucent fabric sheet folding away from the viewer.
+Increase the number of curves significantly.
 
-This section must be noticeably darker than the upper-middle formation.
+Use fine strokes, approximately 0.35–0.65 px at the existing reference rendering scale, adjusting as necessary for crisp visibility.
 
-Use deep ocean blue, dark steel blue, and muted cyan-blue.
+The mesh must not become a regular rectangular grid.
 
-The mesh should still be clearly visible, but the interior should contain dark regions and subtle highlights.
+It must deform naturally around every fold.
 
-The right edge should taper and fold naturally rather than ending as a smooth oval.
+Do not allow large portions of the sculpture to become smooth, featureless surfaces.
 
-F. Narrow descending connection
+Even dark regions should retain visible mesh detail.
 
-From the central-lower portion of the sculpture, create a narrow twisting section that descends vertically.
+9. Remove the incorrect lighting style
 
-This section should look like the fabric has been pulled into a narrow twisted connection.
+The current version contains very bright white highlights resembling reflections on polished metal.
 
-It should curve slightly from side to side.
+These are not appropriate.
 
-The width should change continuously.
+Remove:
 
-The mesh filaments should become compressed around the narrow folds.
+- Large white reflective patches.
+- Strong specular highlights.
+- Metallic reflections.
+- Overexposed white edges.
+- Excessive glow.
+- Glossy plastic-like shading.
 
-Some areas should almost disappear into the black background.
+Instead, use:
 
-Other areas should have subtle steel-blue illumination.
+- Fine blue filament illumination.
+- Subtle cyan-blue highlights.
+- Dark navy recessed folds.
+- Soft gradients following surface curvature.
+- Gentle depth-dependent transparency.
 
-This section must visually connect the large lower formation to the final extension.
+The mesh should look luminous, not reflective.
 
-G. Bottom folded extension
+10. Correct the colours
 
-The sculpture ends with a small, delicate, flowing mesh surface.
+Use the following restrained blue palette.
 
-This extension is positioned slightly left of the main vertical axis.
+Purpose| Hex colour
+Background| #000000
+Deepest shadows| #052131
+Dark navy| #072F44
+Dark ocean blue| #0D3C54
+Ocean blue| #124965
+Steel blue| #1A5775
+Medium blue| #236787
+Illuminated blue| #317899
+Brighter blue| #3E8AAE
+Cyan-blue highlight| #509FC4
+Light blue highlight| #6CB6D9
 
-It emerges from the narrow descending connection.
+Do not introduce unrelated colours.
 
-It first curves downwards, then expands into a small, leaf-like piece of translucent folded fabric.
+Avoid excessive turquoise and pure white.
 
-Its silhouette is irregular and asymmetrical.
+The brightest filaments should remain blue-cyan rather than white.
 
-One side curves outward while the other side forms a more delicate inward fold.
+11. SVG geometry changes
 
-The lower end narrows into a slightly pointed, curved tip.
+Inspect the current geometry-generation code.
 
-The mesh lines should follow the curvature of the small surface.
+If the surfaces are currently generated as filled polygons with decorative lines, replace that approach.
 
-It should look like the final unfolding of the same piece of fabric, not an independent leaf or decorative object.
+Use parametric 3D surfaces and generate the wireframe directly from their projected geometry.
 
-Use moderate blue illumination with visible individual filaments.
+Each surface should have independent control over:
 
-4. Accurate colour palette
+- Width.
+- Curvature.
+- Twist.
+- Fold depth.
+- Surface deformation.
+- Mesh density.
+- Transparency.
+- Lighting.
 
-IMPORTANT: Do not use a generic neon cyan or bright turquoise palette.
+Ensure that the upper and lower formations have distinct, broad, organic shapes.
 
-The reference artwork uses a much more restrained, sophisticated steel-blue and ocean-blue palette.
+Use appropriate depth ordering to simulate overlapping fabric.
 
-Use the following sampled representative colours as the primary colour system.
+Do not use simple flat Bezier shapes as substitutes for the actual mesh surfaces.
 
-Deepest mesh shadows:
+12. Mandatory visual refinement
 
-- #052131
-- #072F44
+After making these changes:
 
-Dark ocean blue:
+1. Render the updated SVG.
+2. Inspect the entire sculpture.
+3. Check whether the broad upper formation expands towards the left.
+4. Check whether the lower formation expands towards the right.
+5. Check whether the central region is woven rather than solid.
+6. Check that every major surface has dense mesh detail.
+7. Check that the white metallic reflections are gone.
+8. Check that the lower tail has an organic folded appearance.
+9. Check that the sculpture looks translucent.
+10. Refine the geometry until the result no longer resembles a glossy metallic sculpture.
 
-- #0D3C54
-- #124965
+Perform at least three iterations.
 
-Medium steel blue:
+Final acceptance criteria
 
-- #1A5775
-- #236787
+The updated artwork should look like a delicate, flowing, three-dimensional blue wireframe fabric sculpture.
 
-Illuminated blue:
+The most important changes are:
 
-- #317899
-- #3E8AAE
+1. Significantly improve the overall silhouette.
+2. Make the broad fabric formations wider and more organic.
+3. Eliminate the glossy solid-object appearance.
+4. Increase mesh density substantially.
+5. Remove white specular highlights.
+6. Make the entire sculpture appear translucent and woven.
 
-Bright blue highlights:
+Do not just make cosmetic adjustments to the current output.
 
-- #509FC4
-- #6CB6D9
+Fix the underlying geometry and surface rendering.
 
-These colours are the foundation of the artwork.
-
-Do not introduce unrelated purple, green, red, yellow, or strong turquoise tones.
-
-The brightest areas should remain blue with a subtle cyan character.
-
-Colour distribution
-
-The darkest colours should be used in recessed folds, rear surfaces, and areas facing away from the light.
-
-The medium ocean-blue shades should dominate the majority of the mesh.
-
-The brighter shades should appear along exposed ridges, illuminated curves, and selected intersections.
-
-The upper-middle formation should contain more bright blue than the lower formation.
-
-The lower formation should contain a larger proportion of dark ocean blue.
-
-The descending connection should alternate between deep blue shadows and selected brighter filaments.
-
-The bottom extension should use medium blue with subtle highlights.
-
-Do not fill the entire sculpture with the brightest colour.
-
-The contrast between dark and illuminated filaments is essential to its appearance.
-
-5. Wireframe construction
-
-The sculpture must be constructed using a genuine, intricate wireframe mesh.
-
-Do not draw a solid blue surface and place a few decorative lines over it.
-
-The mesh itself must define the complete geometry.
-
-Use two families of interconnected curves.
-
-Longitudinal lines
-
-These lines travel along the length of each fabric surface.
-
-They follow the direction of the folds and flow.
-
-They should remain smooth and continuous wherever possible.
-
-As the surface twists, the lines should curve naturally.
-
-Transverse lines
-
-These lines travel across the width of each surface.
-
-They intersect the longitudinal lines and wrap around the fabric.
-
-They must deform according to the surface geometry.
-
-Together, these two families should produce a very fine woven-net appearance.
-
-Mesh density
-
-Use hundreds or thousands of visible-looking fine filaments.
-
-The spacing should be relatively tight and consistent across each individual surface.
-
-The lines should be extremely thin.
-
-Avoid thick outlines.
-
-Avoid large grid openings.
-
-Avoid straight horizontal and vertical lines.
-
-Avoid rigid diamond grids.
-
-The mesh should resemble a highly detailed mathematical surface with extremely fine woven fibres.
-
-The lines should remain individually distinguishable, particularly in the illuminated areas.
-
-6. Three-dimensional parametric geometry
-
-Use parametric surfaces to create the fabric.
-
-Define surfaces using longitudinal and transverse parameters.
-
-For example:
-
-P(u,v) = (x(u,v), y(u,v), z(u,v))
-
-Use variable-width surfaces, nonlinear twisting, multiple-frequency folds, smooth displacement, and depth variation.
-
-The geometry should produce:
-
-- Wide, flowing surfaces.
-- Narrow twisted connections.
-- Smooth transitions between folds.
-- Irregular asymmetrical boundaries.
-- Convincing foreground and background relationships.
-
-The surface must not resemble a flat mathematical sine wave.
-
-Use suitable 3D projection to convert the geometry into two-dimensional SVG paths.
-
-Each major surface should be generated with its own controlled geometry, while maintaining continuity between connected sections.
-
-7. Lighting and transparency
-
-The sculpture should appear translucent.
-
-Use different opacity levels for foreground and background mesh lines.
-
-Introduce subtle illumination along selected ridges.
-
-Create depth through darker recessed folds and brighter exposed folds.
-
-Use soft blue glow sparingly.
-
-The filaments must remain sharp and visible.
-
-Do not create excessive bloom or white neon lighting.
-
-The visual result should be a luminous blue mesh sculpture floating against blackness.
-
-8. SVG requirements
-
-Produce a standalone, editable SVG using:
-
-- Native SVG paths.
-- Parametrically generated mesh curves.
-- Linear gradients.
-- Radial gradients.
-- Clipping paths.
-- Masks.
-- Controlled opacity.
-- Subtle SVG filters.
-
-You may use Python or JavaScript to generate the mathematical geometry and SVG paths.
-
-The final SVG must contain the complete vector artwork.
-
-No embedded PNG, JPEG, WebP, base64 images, or external rendering dependencies.
-
-The artwork must render independently in a modern browser.
-
-9. Things to avoid
-
-Do not create:
-
-- Generic blue smoke.
-- Blue fire.
-- Ocean waves.
-- Simple ribbons.
-- Spiral sculptures.
-- Geometric flowers.
-- Symmetrical objects.
-- Solid blue surfaces.
-- Thick neon outlines.
-- Generic cyan gradients.
-- Decorative particles.
-- Unrelated abstract shapes.
-
-The sculpture must retain its characteristic structure of a narrow upper fold, large bright leftward expansion, complex central crossing, darker broad rightward lower expansion, narrow descending twist, and small bottom extension.
-
-10. Quality and refinement
-
-Generate the SVG, render a preview, and inspect the result.
-
-Perform several refinement iterations.
-
-Prioritize:
-
-1. Correct overall silhouette.
-2. Accurate arrangement of the broad and narrow formations.
-3. Complex surface folds.
-4. Fine woven mesh density.
-5. Realistic depth and transparency.
-6. Accurate steel-blue colour distribution.
-7. Subtle lighting.
-
-Do not simplify the geometry merely to reduce code complexity.
-
-The finished artwork should look like a sophisticated, mathematically generated 3D wireframe fabric sculpture.
-
-The most important visual characteristic is the contrast between the thousands of delicate blue filaments and the deep black background. Preserve the natural flowing folds, the intricate mesh texture, and the restrained blue illumination.
+Preserve the existing file structure and output configuration wherever possible.
