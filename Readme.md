@@ -5,7 +5,14 @@ You have already generated an SVG representing an abstract blue wireframe sculpt
 The current result captures the broad concept, but it is visually different from the intended artwork.
 
 Your task is to FIX THE EXISTING SVG implementation.
-
+[[Cloth Teal Vert.jpg]](cloth)
+A flat illustration.
+A conventional ribbon.
+A simple sine-wave pattern.
+A stack of horizontal waves.
+A collection of unrelated circles.
+A glowing neon tube.
+A generic abstract AI wall
 Do not simply adjust colours or add more glow. The fundamental problem is the geometry, surface construction, mesh density, and rendering style.
 
 Preserve the existing output dimensions and technical requirements. Do not change the established canvas configuration.
