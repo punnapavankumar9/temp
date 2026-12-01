@@ -3,7 +3,7 @@ Visual Correction Task: Make the Existing SVG Match the Original Blue Wireframe 
 You have already generated an SVG representing an abstract blue wireframe sculpture.
 
 The current result captures "the broad concept, but it is visually different from the intended artwork.
-![hwllo]("Cloth%20Teal%20Vert.jpg")
+![hwllo](Cloth%20Teal%20Vert.jpg)
 A flat illustration.
 A conventional ribbon.
 A simple sine-wave pattern.
